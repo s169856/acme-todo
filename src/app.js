@@ -43,4 +43,4 @@ function createApp(store) {
   });
 }
 
-module.exports = { createApp };
+module.exports = { createApp
