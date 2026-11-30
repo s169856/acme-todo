@@ -12,4 +12,5 @@ jobs:
   sys-info:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "${{github.user.name}}"
+      - name: Hostname
+        run: hostname
