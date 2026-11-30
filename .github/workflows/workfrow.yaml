@@ -1,0 +1,14 @@
+name: Eerste workflow labo 10
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "stack/**"
+      - ".github/workflows/workflow.yaml"
+  workflow_dispatch:
+
+jobs:
+  runs-on: ubuntu-latest
+  steps:
+    - run: echo "${{github.user.name}}"
