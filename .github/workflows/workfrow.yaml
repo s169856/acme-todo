@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  Wauwie-github-actions:
+  sys-info:
     runs-on: ubuntu-latest
     steps:
       - run: echo "${{github.user.name}}"
