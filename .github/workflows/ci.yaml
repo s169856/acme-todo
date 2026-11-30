@@ -1,0 +1,39 @@
+name: Tweed workflow labo 10
+on:
+  push:
+    branches: 
+      - main
+    paths:
+      - "stack/**"
+      - "./github/workflows/ci.yaml"
+
+  pull_request:
+    branches: 
+      - main
+    paths:
+      - "stack/**"
+      - "./github/workflows/ci.yaml"
+    
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Node.js installeren
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Tests uitvoeren
+        run: npm test
+
+
+
+
